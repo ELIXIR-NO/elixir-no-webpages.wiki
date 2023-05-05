@@ -1,4 +1,4 @@
-# Structure
+## Structure
 Services pages are separated in three categories:
 * E-infrastructure
 * Tools and data resources
@@ -20,14 +20,15 @@ title: 'Menu Title'    # How the services name will appear in the table of conte
 id: 'main-title'       # The identifier of the section
 ---
 
-# Main title
+### Main title
 ```
 
 Three things have to be correctly:
 * `title` How the services name will appear in the table of content. 
 * `id` Used for internal anchor of the page. It must match the first header of the content (here # Main title) but in lower case, space replace with '-' and special characters such as '@' or '/' must be removed.
-* `# Main title` The header of the content. It will appear in the body of the services page and can be different from the `title` define in the metadata.
+* `### Main title` The header of the content. It will appear in the body of the services page and can be different from the `title` define in the metadata. It needs to be a level 3 title (###)
 
-The rest of the file can be edited as any markdown. Internal links can be used to refer to other services of the body of the page using the value of the `id` parameters, for example: [link to main title](#main-title) will create an anchor to this section.
+The rest of the file can be edited as any markdown. Internal links can be used to refer to other services of the body of the page using the value of the `id` parameters, for example: `[link to main title](#main-title)` will create an anchor to this section.
 
+It should be noted that the name of the file does note matter.
 
