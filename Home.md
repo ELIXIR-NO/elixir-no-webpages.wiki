@@ -46,7 +46,7 @@
 
 #### 7. **Make Changes:**
    - Open the project in your favorite code editor.
-   - Make the desired changes.
+   - Make the desired changes. For more detailed instructions, refer to [Making Changes/Add Content]().
 
 #### 8. **Commit Changes:**
    - After making changes, stage them and commit:
