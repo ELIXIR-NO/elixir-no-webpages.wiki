@@ -25,7 +25,7 @@
    - Open a terminal or command prompt.
    - Set your username and email:
      ```bash
-     git config --global user.name "Your Name"
+     git config --global user.name "Your Username"
      git config --global user.email "your.email@example.com"
      ```
 
