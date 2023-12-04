@@ -15,8 +15,7 @@
    - Follow the instructions to verify your email.
 
 #### 2. **Access Repository and Request Permission:**
-   - If someone else owns the repository, ask them to add you as a collaborator.
-   - If you own the repository, skip this step.
+   - If someone else owns the repository, ask them to add you as a collaborator(in our case, contact [Joshua Baskaran](joshua.baskaran@uit.no)).
 
 #### 3. **Install Git:**
    - Download and install Git from [Git Official Website](https://git-scm.com/downloads).
