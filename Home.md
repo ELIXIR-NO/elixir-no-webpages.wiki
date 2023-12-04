@@ -6,3 +6,70 @@
 2. [TailwindCSS](https://tailwindcss.com/) - Our styling system
 3. [ReactJS](https://react.dev/reference/react) - When we need complex JS interactivity
 4. [TypeScript](https://www.typescriptlang.org/docs/) - Not the prettiest website or the most easy to navigate, but does the job.
+
+## GitHub Tutorial for Beginners
+
+#### 1. **Create a GitHub Account:**
+   - Go to [GitHub](https://github.com/).
+   - Click on "Sign up" and fill in the required information (username, email, password).
+   - Follow the instructions to verify your email.
+
+#### 2. **Access Repository and Request Permission:**
+   - If someone else owns the repository, ask them to add you as a collaborator.
+   - If you own the repository, skip this step.
+
+#### 3. **Install Git:**
+   - Download and install Git from [Git Official Website](https://git-scm.com/downloads).
+
+#### 4. **Configure Git:**
+   - Open a terminal or command prompt.
+   - Set your username and email:
+     ```bash
+     git config --global user.name "Your Name"
+     git config --global user.email "your.email@example.com"
+     ```
+
+#### 5. **Clone the Repository:**
+   - Go to the repository on GitHub.
+   - Click on the "Code" button and copy the repository URL.
+   - Open a terminal/command prompt and run:
+     ```bash
+     git clone https://github.com/ELIXIR-NO/elixir-no-webpages.git
+     cd elixir-no-webpages
+     ```
+
+#### 6. **Create a New Branch:**
+   - It's good practice to work in a separate branch for each feature or bug fix.
+   - Create a new branch:
+     ```bash
+     git checkout -b new-branch
+     ```
+
+#### 7. **Make Changes:**
+   - Open the project in your favorite code editor.
+   - Make the desired changes.
+
+#### 8. **Commit Changes:**
+   - After making changes, stage them and commit:
+     ```bash
+     git add .
+     git commit -m "Description of the changes"
+     ```
+
+#### 9. **Push Changes to GitHub:**
+   - Push your changes to the repository:
+     ```bash
+     git push origin new-branch
+     ```
+
+#### 10. **Create a Pull Request:**
+   - Go to the repository on GitHub.
+   - Switch to the branch you just pushed.
+   - Click on "New pull request."
+   - Write a title and description for your changes.
+   - Submit the pull request.
+
+#### 11. **Merge Changes:**
+   - If you own the repository, you can merge the changes.
+   - Review the changes and click "Merge pull request."
+
