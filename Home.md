@@ -25,10 +25,10 @@
 
 #### 4. For users familiar with terminal commands:
 
-#### 4.1 **Install Git:**
+#### 4.1. **Install Git:**
    - Download and install Git from [Git Official Website](https://git-scm.com/downloads).
 
-#### 4.2 **Configure Git:**
+#### 4.2. **Configure Git:**
    - Open a terminal or command prompt.
    - Set your username and email:
      ```bash
@@ -36,7 +36,7 @@
      git config --global user.email "your.email@example.com"
      ```
 
-#### 4.3 **Clone the Repository:**
+#### 4.3. **Clone the Repository:**
    - Go to the repository on GitHub.
    - Click on the "Code" button and copy the repository URL.
    - Open a terminal/command prompt and run:
@@ -45,38 +45,38 @@
      cd elixir-no-webpages
      ```
 
-#### 4.4 **Create a New Branch:**
+#### 4.4. **Create a New Branch:**
    - It's good practice to work in a separate branch for each feature or bug fix.
    - Create a new branch:
      ```bash
      git checkout -b new-branch
      ```
 
-#### 4.5 **Make Changes:**
+#### 4.5. **Make Changes:**
    - Open the project in your favorite code editor.
    - Make the desired changes. For more detailed instructions, refer to [Making Changes/Add Content]().
 
-#### 4.6 **Commit Changes:**
+#### 4.6. **Commit Changes:**
    - After making changes, stage them and commit:
      ```bash
      git add .
      git commit -m "Description of the changes"
      ```
 
-#### 4.7 **Push Changes to GitHub:**
+#### 4.7. **Push Changes to GitHub:**
    - Push your changes to the repository:
      ```bash
      git push origin new-branch
      ```
 
-#### 4.8 **Create a Pull Request:**
+#### 4.8. **Create a Pull Request:**
    - Go to the repository on GitHub.
    - Switch to the branch you just pushed.
    - Click on "New pull request."
    - Write a title and description for your changes.
    - Submit the pull request.
 
-#### 4.9 **Merge Changes:**
+#### 4.9. **Merge Changes:**
    - If you own the repository, you can merge the changes.
    - Review the changes and click "Merge pull request."
 
