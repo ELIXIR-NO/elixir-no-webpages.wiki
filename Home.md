@@ -14,7 +14,7 @@
    - Click on "Sign up" and fill in the required information (username, email, password).
    - Follow the instructions to verify your email.
 
-![Git01](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/777dbb22-3025-49d8-be28-995b3a3075cb)
+![Git01](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/9df62f2b-3486-482d-b18b-ccf81f196118)
 
 #### 2. **Access Repository and Request Permission:**
    - If someone else owns the repository, ask them to add you as a collaborator(in our case, contact [Joshua Baskaran](joshua.baskaran@uit.no)).
