@@ -41,7 +41,7 @@
 
 ![Git05](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/1ce594a5-31be-4ee0-81d6-9abbf2a6bcd1)
 
-#### 3.5 Write a title for your modification, such as 'Update of the tromsoe.astro file,' add any additional comments if desired, and click 'commit changes' again.
+#### 3.5 Write a title for your modification, such as 'Update tromsoe.astro' add any additional comments if desired, and click 'commit changes' again.
 
 ![Git06](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/13e85350-bf7d-49a9-8b13-8b4239320914)
 
