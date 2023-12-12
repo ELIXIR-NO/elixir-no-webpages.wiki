@@ -41,6 +41,8 @@
 
 ![Git04](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/216b0448-947f-456f-9a85-b746b9ebfaff)
 
+---
+
 ![Git05](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/1ce594a5-31be-4ee0-81d6-9abbf2a6bcd1)
 
 #### 3.5. Write a title for your modification, such as 'Update tromsoe.astro' add any additional comments if desired, and click 'commit changes' again.
@@ -54,6 +56,8 @@
 #### 3.7. Specify the file name (1) and add the content(2). And just like in the editing process, when you finish the content, click 'Commit changes'(3) and choose a title for your modification."
 
 ![Git08](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/de01e631-4006-4181-8832-1e2218af3d5e)
+
+---
 
 ![Git09](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/61feee5d-32a4-419e-ac8f-d26cc8618627)
 
