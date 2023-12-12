@@ -37,10 +37,9 @@
 
 #### 3.4 Once the new branch is created, navigate to the folder or file you want to modify. Click the edit button, make the necessary changes, and then click 'commit changes.'
 
-![Git04](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/5f3d
+![Git04](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/5f3da33b-259d-44db-8b56-cac21e7bd2ab)
 
 ![Git05](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/1ce594a5-31be-4ee0-81d6-9abbf2a6bcd1)
-a33b-259d-44db-8b56-cac21e7bd2ab)
 
 #### 3.5 Write a title for your modification, such as 'Update of the tromsoe.astro file,' add any additional comments if desired, and click 'commit changes' again.
 
