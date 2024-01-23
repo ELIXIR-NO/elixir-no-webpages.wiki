@@ -1,0 +1,1 @@
+For create a content for news section
