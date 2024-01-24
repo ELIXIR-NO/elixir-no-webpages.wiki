@@ -14,24 +14,12 @@
 
 ![image](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/60746edc-c965-4667-a3c8-b28ad2da8c51)
 
-#### 3.1.1 Switching to "dev_1.1" Branch:
+#### 3.2. Switching to "dev_1.1" Branch:
    - To switch from the current branch to the [dev_1.1](https://github.com/ELIXIR-NO/elixir-no-webpages/tree/dev_v1.1) branch we use at the moment, click on "main" and after select the "**dev_1.1**"
 
 ![image](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/43ae5d5d-2675-4c06-9185-7c11e38a3205)
 
-#### 3.2. You can edit any present file, but for organizational purposes, it is recommended that you first create a branch to preview your changes before merging them into the main project. To create a branch, you need to click on the 'branches' section.
-
-![Git02](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/e79ef513-d076-4d7f-a90b-ef62a6305138)
-
-#### 3.3. Click on 'New branch.' Select the name of the new branch, something like 'Test_tutorial,' and choose the repository it will be based on.
-
-![Git03](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/834e2e55-ba54-4cfc-8e69-52b63c99a12b)
-
----
-
-![image](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/018a6ebd-faef-40fa-a531-54de3a37451c)
-
-#### 3.4. Once the new branch is created, navigate to the folder or file you want to modify. Click the edit button, make the necessary changes, and then click 'commit changes.'
+#### 3.3. With the branch "dev_1.1" (or your selected branch) now active, you can freely edit any file. Click the edit button, make the necessary changes, and then click 'commit changes.'
 
 ![Git04](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/216b0448-947f-456f-9a85-b746b9ebfaff)
 
@@ -39,15 +27,15 @@
 
 ![Git05](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/1ce594a5-31be-4ee0-81d6-9abbf2a6bcd1)
 
-#### 3.5. Write a title for your modification, such as 'Update tromsoe.astro' add any additional comments if desired, and click 'commit changes' again.
+#### 3.4. Write a title for your modification, such as 'Update tromsoe.astro' add any additional comments if desired, and click 'commit changes' again.
 
 ![Git06](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/13e85350-bf7d-49a9-8b13-8b4239320914)
 
-#### 3.6. If you wish to create a new file, navigate to a project folder. Click on 'Add new file' or 'Upload files.'
+#### 3.5. If you wish to create a new file, navigate to a project folder. Click on 'Add new file' or 'Upload files.'
 
 ![Git07](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/be605da2-4c1d-490f-9677-4a088da4eaad)
 
-#### 3.7. Specify the file name (1) and add the content(2). And just like in the editing process, when you finish the content, click 'Commit changes'(3) and choose a title for your modification."
+#### 3.6. Specify the file name (1) and add the content(2). And just like in the editing process, when you finish the content, click 'Commit changes'(3) and choose a title for your modification."
 
 ![Git08](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/de01e631-4006-4181-8832-1e2218af3d5e)
 
