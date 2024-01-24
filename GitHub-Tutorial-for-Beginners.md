@@ -15,7 +15,7 @@
 ![image](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/60746edc-c965-4667-a3c8-b28ad2da8c51)
 
 #### 3.1.1 Switching to "dev_1.1" Branch:
-   - To switch from the current branch to the ![dev_1.1](https://github.com/ELIXIR-NO/elixir-no-webpages/tree/dev_v1.1) branch we use at the moment, click on "main" and after select the "**dev_1.1**"
+   - To switch from the current branch to the [dev_1.1](https://github.com/ELIXIR-NO/elixir-no-webpages/tree/dev_v1.1) branch we use at the moment, click on "main" and after select the "**dev_1.1**"
 
 ![image](https://github.com/ELIXIR-NO/elixir-no-webpages/assets/21042219/43ae5d5d-2675-4c06-9185-7c11e38a3205)
 
